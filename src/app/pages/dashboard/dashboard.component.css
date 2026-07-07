@@ -1,0 +1,9 @@
+*
+  {
+    background: url(../../../assets/img/background-legislation.jpg)no-repeat center center fixed  ;
+    -webkit-background-size: cover;
+    -moz-background-size: cover;
+    -o-background-size: cover;
+    background-size: cover;
+    width: 100%;
+}

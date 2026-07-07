@@ -1,0 +1,21 @@
+.footer
+{
+    overflow: hidden;
+    position:sticky;
+    top: 100%;
+    background-color: rgb(191, 176, 233);
+    padding: 10px, 5px ;
+
+}
+
+/* h1
+{
+
+    font-size: 30px;
+} */
+
+p
+{
+    padding-left: 130px;
+    font-size: 15px;
+}

@@ -1,0 +1,19 @@
+<input type='checkbox' id='form-switch'>
+<form id='login-form' action="submit">
+
+  <input type="text"  placeholder="Username" required>
+  <input type="password" placeholder="Password" required>
+  <button type='submit'>Login</button>
+  <label for='form-switch'><span>Register(click here)</span></label>
+</form>
+<form id='register-form' action="" method='post'>
+  <input type="text" placeholder="Name" required>
+  <input type="text" placeholder="Username" required>
+
+  <input type="date" placeholder="Dob" required>
+  <input id="password" type="password" placeholder="Password" required onchange="validatepassword()">
+<input id="confirm_password" type="password" placeholder="Confirm Password" required onkeyup="validatepassword()">
+  <input type="number" placeholder="ContactNumber" required>
+  <button type='submit'>Register</button>
+  <label for='form-switch'>Already a Member ? SignIn Now.</label>
+</form>
